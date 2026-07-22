@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anchor is a browser extension that helps young shoppers pause impulse purchases and buy what matters.">
+  <title>Anchor | Pause Before You Purchase</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Anchor home">
+      <span class="brand-mark" aria-hidden="true">
+        <span class="anchor-logo" aria-hidden="true"></span>
+      </span>
+      <span>anchor</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="#demo">Try demo</a>
+    </nav>
+
+    <a class="button button-small" href="download.html">Get Anchor</a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> A pause button for impulse buying</div>
+        <h1>Pause the impulse.<br><em>Buy what matters.</em></h1>
+      </div>
+
+      <div class="hero-visual" aria-label="Anchor extension preview">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+
+        <div class="browser-card">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">northline.co/products/essential-hoodie</div>
+            <div class="browser-anchor"><span class="anchor-logo" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="store-page">
+            <div class="product-image" aria-hidden="true">
+              <div class="hoodie">
+                <div class="hood"></div>
+                <div class="body"></div>
+                <div class="sleeve sleeve-left"></div>
+                <div class="sleeve sleeve-right"></div>
+                <div class="pocket"></div>
+              </div>
+              <span class="trend-chip">TRENDING</span>
+            </div>
+            <div class="product-info">
+              <span class="store-kicker">NORTHLINE</span>
+              <h3>Cloud Oversized Hoodie</h3>
+              <div class="stars">★★★★★ <span>4.8</span></div>
+              <strong>$68.00</strong>
+              <button class="fake-cart" type="button" data-open-anchor>Add to cart</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="anchor-popup popup-preview" aria-label="Anchor reminder">
+          <div class="popup-head">
+            <div class="popup-brand"><span aria-hidden="true"><span class="anchor-logo" aria-hidden="true"></span></span> anchor</div>
+            <button class="icon-button" type="button" aria-label="Close preview">×</button>
+          </div>
+          <div class="popup-content">
+            <span class="popup-label">Before you buy...</span>
+            <h2>You may already have this.</h2>
+            <div class="insight-list">
+              <div class="insight"><span class="insight-icon">2</span><p>You own <b>2 similar hoodies</b>.</p></div>
+              <div class="insight"><span class="insight-icon">$</span><p>You’ve spent <b>$126 on clothing</b> this month.</p></div>
+              <div class="insight"><span class="insight-icon">↘</span><p>Your last trend purchase was used <b>twice</b>.</p></div>
+            </div>
+            <button class="popup-primary" type="button" data-scroll-demo>Pause for 24 hours</button>
+            <button class="popup-secondary" type="button" data-scroll-demo>Continue intentionally</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="intro-section section-shell" aria-label="About Anchor">
+      <div class="intro-layout">
+        <p class="intro-statement">
+          Anchor is a browser extension that steps in at checkout with reminders about what you own,
+          what you’ve spent, and the trends you’ve already left behind.
+        </p>
+
+        <div class="intro-trust" aria-label="Anchor prototype benefits">
+          <div class="intro-trust-item">
+            <span class="intro-trust-check" aria-hidden="true">✓</span>
+            <span>Free prototype</span>
+          </div>
+
+          <div class="intro-trust-item">
+            <span class="intro-trust-check" aria-hidden="true">✓</span>
+            <span>You stay in control</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="how-scroll section-shell">
+      <div class="how-scroll-grid">
+        <div class="how-scroll-visual">
+          <div class="how-visual-sticky">
+            <div class="how-visual-card">
+              <div class="how-visual-bar">
+                <div class="how-visual-dots"><span></span><span></span><span></span></div>
+                <div class="how-visual-address">northline.co/cart</div>
+                <div class="how-visual-anchor">
+                  <span class="anchor-logo" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <div class="how-visual-screen">
+                <div class="how-visual-content" aria-hidden="true">
+                  <h4>Your shopping cart</h4>
+
+                  <div class="how-cart-items">
+                    <div class="how-cart-item">
+                      <div class="how-cart-thumb shirt"></div>
+                      <div class="how-cart-lines"><b>Striped everyday tee</b><span></span><span></span></div>
+                    </div>
+                    <div class="how-cart-item">
+                      <div class="how-cart-thumb shoes"></div>
+                      <div class="how-cart-lines"><b>Cloud runner</b><span></span><span></span></div>
+                    </div>
+                    <div class="how-cart-item">
+                      <div class="how-cart-thumb pants"></div>
+                      <div class="how-cart-lines"><b>Weekend joggers</b><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="how-visual-overlay"></div>
+
+                <aside class="how-popup-card" aria-live="polite">
+                  <div class="how-popup-head">
+                    <div class="popup-brand">
+                      <span aria-hidden="true"><span class="anchor-logo"></span></span>
+                      anchor
+                    </div>
+                    <span class="how-popup-close" aria-hidden="true">×</span>
+                  </div>
+
+                  <div class="how-panel is-active" data-how-panel="0">
+                    <span class="popup-label">See the pattern</span>
+                    <h3>You may already have this.</h3>
+                    <div class="how-panel-insights">
+                      <div><span>2</span><p>You own <b>2 similar hoodies</b>.</p></div>
+                      <div><span>$</span><p>You’ve spent <b>$126 on clothing</b> this month.</p></div>
+                      <div><span>↘</span><p>Your last trend purchase was used <b>twice</b>.</p></div>
+                    </div>
+                    <button type="button">View what I own</button>
+                  </div>
+
+                  <div class="how-panel" data-how-panel="1">
+                    <span class="popup-label">Break the rush</span>
+                    <h3>Give the impulse time to pass.</h3>
+                    <p class="how-panel-copy">Anchor adds a small pause before checkout, enough time to leave autopilot and reconsider.</p>
+                    <div class="how-wait-card">
+                      <span>Cooling-off period</span>
+                      <b>24 hours</b>
+                    </div>
+                    <button type="button">Pause this purchase</button>
+                  </div>
+
+                  <div class="how-panel" data-how-panel="2">
+                    <span class="popup-label">Choose on purpose</span>
+                    <h3>The final decision stays yours.</h3>
+                    <p class="how-panel-copy">Use what you own, wait until tomorrow, or continue after making a deliberate choice.</p>
+                    <div class="how-choice-list">
+                      <span>Use what I own</span>
+                      <span>Wait 24 hours</span>
+                      <span>Continue intentionally</span>
+                    </div>
+                  </div>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="how-scroll-copy">
+          <span class="eyebrow"><span></span> How it works</span>
+          <h2>One small pause.<br>One better decision.</h2>
+
+          <div class="how-scroll-steps">
+            <div class="how-scroll-line" aria-hidden="true">
+              <span class="how-scroll-line-active"></span>
+            </div>
+
+            <div class="how-scroll-step-list">
+              <article class="how-scroll-step is-active" data-how-step="0">
+                <div class="how-scroll-step-inner">
+                  <h3>1. See the pattern</h3>
+                  <p>Anchor puts past purchases in context, showing similar things you own, recent spending, and trends you stopped caring about.</p>
+                </div>
+              </article>
+
+              <article class="how-scroll-step" data-how-step="1">
+                <div class="how-scroll-step-inner">
+                  <h3>2. Break the rush</h3>
+                  <p>A little friction at checkout interrupts the jump from seeing something to buying it.</p>
+                </div>
+              </article>
+
+              <article class="how-scroll-step" data-how-step="2">
+                <div class="how-scroll-step-inner">
+                  <h3>3. Choose on purpose</h3>
+                  <p>You make the final call. Wait, use what you own, or continue after a deliberate pause.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="demo-section">
+      <div class="section-shell demo-shell">
+        <div class="demo-copy">
+          <span class="eyebrow eyebrow-light"><span></span> Interactive demo</span>
+          <h2>Try the checkout moment.</h2>
+          <p>Click checkout. Anchor will step in before the purchase goes through.</p>
+          <div class="impact-note">
+            <span>Why it matters</span>
+            <p>Fewer impulse purchases can mean fewer unused products, returns, deliveries, and discarded goods.</p>
+          </div>
+        </div>
+
+        <div class="demo-stage" id="demoStage">
+          <div class="demo-browser">
+            <div class="browser-bar demo-browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-address">northline.co/checkout</div>
+              <div class="browser-anchor active"><span class="anchor-logo" aria-hidden="true"></span></div>
+            </div>
+
+            <div class="checkout-page">
+              <div class="checkout-title-row">
+                <div>
+                  <span>Checkout</span>
+                  <h3>Your order</h3>
+                </div>
+                <span class="secure-pill">Secure</span>
+              </div>
+
+              <div class="checkout-item">
+                <div class="checkout-thumb"><div class="mini-bag" aria-hidden="true"></div></div>
+                <div><b>Cloud Oversized Hoodie</b><span>Charcoal · M</span></div>
+                <strong>$68.00</strong>
+              </div>
+
+              <div class="checkout-line"><span>Shipping</span><span>Free</span></div>
+              <div class="checkout-line total-line"><b>Total</b><b>$68.00</b></div>
+              <button id="checkoutBtn" class="checkout-button" type="button">Proceed to checkout</button>
+              <small class="checkout-small">By continuing, you agree to the store’s terms.</small>
+            </div>
+          </div>
+
+          <aside id="demoPopup" class="anchor-popup demo-popup" aria-live="polite" aria-hidden="true">
+            <div class="popup-head">
+              <div class="popup-brand"><span aria-hidden="true"><span class="anchor-logo" aria-hidden="true"></span></span> anchor</div>
+              <button id="closePopup" class="icon-button" type="button" aria-label="Close Anchor">×</button>
+            </div>
+
+            <div id="popupMain" class="popup-view active-view">
+              <span class="popup-label">Before you buy...</span>
+              <h2>You’ve been here before.</h2>
+              <div class="insight-list">
+                <button class="insight insight-button" type="button" id="similarBtn">
+                  <span class="insight-icon">2</span>
+                  <p>You own <b>2 similar hoodies</b>.<small>Tap to view them</small></p>
+                  <span>›</span>
+                </button>
+                <div class="insight"><span class="insight-icon">$</span><p>You’ve spent <b>$126 on clothing</b> this month.</p></div>
+                <div class="insight"><span class="insight-icon">↘</span><p>Your last trend purchase was used <b>twice</b>.</p></div>
+              </div>
+              <button id="pausePurchase" class="popup-primary" type="button">Wait 24 hours</button>
+              <button id="continuePurchase" class="popup-secondary" type="button">Continue anyway</button>
+            </div>
+
+            <div id="popupSimilar" class="popup-view">
+              <button class="back-link" type="button" data-back>← Back</button>
+              <span class="popup-label">Your closet</span>
+              <h2>You may already have this.</h2>
+              <div class="owned-list">
+                <div class="owned-item">
+                  <span class="owned-thumb charcoal"></span>
+                  <p><b>Black oversized hoodie</b><small>Bought 3 months ago · Used 4 times</small></p>
+                </div>
+                <div class="owned-item">
+                  <span class="owned-thumb grey"></span>
+                  <p><b>Grey zip hoodie</b><small>Bought 6 months ago · Rarely used</small></p>
+                </div>
+              </div>
+              <button id="useMine" class="popup-primary" type="button">Use what I own</button>
+            </div>
+
+            <div id="popupFriction" class="popup-view">
+              <button class="back-link" type="button" data-back>← Back</button>
+              <span class="popup-label">One last pause</span>
+              <h2>Would you want it if it wasn’t trending?</h2>
+              <p class="friction-copy">Hold the button to continue. Let the impulse pass before you decide.</p>
+              <button id="holdButton" class="hold-button" type="button"><span id="holdProgress"></span><b>Hold to continue</b></button>
+              <small id="holdHint">Hold for 3 seconds</small>
+            </div>
+
+            <div id="popupSuccess" class="popup-view success-view">
+              <div class="success-icon">✓</div>
+              <span class="popup-label">Purchase paused</span>
+              <h2 id="successTitle">Anchored for 24 hours.</h2>
+              <p id="successText">The hoodie is saved to your Anchor list. We’ll check in tomorrow.</p>
+              <div class="protected"><span>Protected from an immediate purchase</span><b>$68</b></div>
+              <button id="resetDemo" class="popup-secondary" type="button">Restart demo</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-shell">
+      <div>
+        <span class="eyebrow"><span></span> Mindful spending, made simple</span>
+        <h2>Keep what matters.<br>Skip what doesn’t.</h2>
+      </div>
+      <a class="button" href="download.html">Try Anchor now</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span class="anchor-logo" aria-hidden="true"></span></span><span>anchor</span></a>
+    <p>Pause the impulse. Buy what matters.</p>
+    <span>SHAD DE Project · 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
